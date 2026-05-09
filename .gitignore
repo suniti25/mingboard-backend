@@ -1,0 +1,34 @@
+# Python cache/compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Django files
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+
+# Logs and coverage
+*.log
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Tooling / IDE
+.vscode/
+.idea/
+.cursor/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
