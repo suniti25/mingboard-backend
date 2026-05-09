@@ -106,7 +106,7 @@ ALLOWED_HOSTS=127.0.0.1,localhost
 
 # PostgreSQL URL format:
 # postgresql://USER:PASSWORD@HOST:PORT/DB_NAME
-DATABASE_URL=postgresql://<user>>:<pw>@127.0.0.1:5432/<db_name>
+DATABASE_URL=postgresql://<user>:<pw>@127.0.0.1:5432/<db_name>
 
 GOOGLE_CLIENT_ID=your-google-client-id
 GOOGLE_CLIENT_SECRET=your-google-client-secret
@@ -153,11 +153,11 @@ Backend starts at `http://127.0.0.1:8000`.
 
 ## Phase 1 - Project Setup
 
-- [ ] Initialize Django project and apps (`users`, `boards`, `collab`).
+- [x] Initialize Django project and apps (`users`, `boards`, `collab`).
 - [ ] Configure environment management (`.env`, settings split by env).
-- [ ] Set up PostgreSQL connection and initial local DB.
-- [ ] Add core dependencies (DRF, auth libs, channels).
-- [ ] Configure base logging and error response format.
+- [x] Set up PostgreSQL connection and initial local DB.
+- [x] Add core dependencies (DRF, auth libs, channels).
+- [x] Configure base logging and error response format.
 
 ## Phase 2 - Authentication (Google OAuth)
 
@@ -171,7 +171,7 @@ Backend starts at `http://127.0.0.1:8000`.
 
 ## Phase 3 - Roles and Permissions
 
-- [ ] Add `role` field to user model (`admin`, `user`).
+- [x] Add `role` field to user model (`admin`, `user`).
 - [ ] Seed at least one admin user for each environment.
 - [ ] Implement permission classes/middleware:
   - [ ] Authenticated users can read/create/update boards.
@@ -188,7 +188,7 @@ Backend starts at `http://127.0.0.1:8000`.
 
 ## Phase 5 - Real-Time Collaboration
 
-- [ ] Set up Channels and ASGI routing.
+- [x] Set up Channels and ASGI routing.
 - [ ] Implement WebSocket endpoint per board.
 - [ ] Broadcast updates to all clients in board room.
 - [ ] Handle basic concurrency strategy (last write wins or versioning).
